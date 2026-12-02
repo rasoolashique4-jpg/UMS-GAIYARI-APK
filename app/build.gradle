@@ -1,0 +1,17 @@
+
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'com.umsgaiyari.sc'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.umsgaiyari.sc'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
